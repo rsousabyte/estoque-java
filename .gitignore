@@ -1,0 +1,12 @@
+target/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.db
+data/
+logs/
+exports/
+.vscode/
+.DS_Store
+docs/ESTUDO.md
